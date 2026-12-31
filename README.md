@@ -2,7 +2,7 @@
 
 I'm **Vedansh**, a security software engineer based in India.
 
-I specialize in offensive & defensive security, malware detection, and building security tools.
+I Learning offensive security to build better defenses, malware detection, and building security tools.
 
 If an idea pops into my head—especially around automation, agentic workflows, or system security—chances are I'll build it and ship it.
 
